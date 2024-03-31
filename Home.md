@@ -17,16 +17,6 @@ Las transferencia o traslado se utiliza para mover el dinero entre las diferente
 
 # 3	Diccionario
 
-* **Tipo de movimiento**: Entrada	Es un registro de ingreso a una cuenta del usuario
-* **Tipo de movimiento**: Salida	Es un registro de egreso a una cuenta del usuario
-* **Tipo de movimiento**: Traslado	Es un movimiento de dinero entre cuentas del mismo usuario.
-* **Usuario**:	Es la representación de una persona natural o jurídica en la aplicación y que tiene como objetivo hacer control del dinero
-* **Cuenta**:	Es un agrupador de las entradas y las salidas, que permiten generar un saldo para indicar dónde está el dinero disponible o si tiene déficit. Cuenta Caja es el dinero en efectivo que gestiona el usuario
-* **Movimiento**:	Es el mayor nivel de detalle del movimiento del dinero. La aplicación no llevará el registro de cada cosa como existe en una factura de un supermercado. El movimiento es definido para llevar el total global de la compra hecha en el supermercado.
-Cree tantos movimientos dependiendo de la cantidad de detalle que requiera, según las condiciones de soportes y acciones compartidas sobre la salida del dinero.
-* **Saldo**:	El sado debe estar presente en cada cuenta.
-* **Entidad**:	Es la persona, negocio, local, sobre el que recae la acción de uso del dinero.
-* **Rol**:	Es el compendio de acciones que puede realizar dentro del sistema. El rol “Buyer” es un usuario operativo y sólo tiene acceso a los movimientos y reportes. El rol “Manager” tiene acceso a maestros, movimientos y reportes.
 
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
@@ -813,25 +803,25 @@ Rol | Es el compendio de acciones que puede realizar dentro del sistema. El   ro
 </html>
 
 
-4	Reglas de negocio
+# 4	Reglas de negocio
 
 
-4.1	Módulo Maestro
+## 4.1	Módulo Maestro
 
-4.1.1	Users
+### 4.1.1	Users
 
 Para crear una cuenta en la plataforma sólo se requiere una cuenta de correo electrónico. El nuevo usuario deberá proveer una contraseña, durante la creación y durante cada acceso a la plataforma.
 
 
-4.1.2	Status
+### 4.1.2	Status
 
 Define un registro como Activo o Inactivo. Los registros en estado Inactivo no se incluyen en la operación del sistema.
 
-4.1.3	MovementType
+### 4.1.3	MovementType
 
 Desde allí se crean los tipos de movimientos: Income, Expense y Transfer. Si se crea u n registro adicional no tendrá ningún efecto dentro del sistema dado que no existe lógica de registro para un nuevo registro.
 
-4.1.4	Roles
+### 4.1.4	Roles
 
 Para el sistema sólo existen los roles Buyer y Manager. Si se crea u n registro adicional no tendrá ningún efecto dentro del sistema dado que no existe lógica de registro para un nuevo registro.
 
@@ -854,7 +844,7 @@ Opciones de menú habilitadas para el Manager:
 •	Report
 
 
-4.1.5	Book
+### 4.1.5	Book
 
 Se registran las cuentas que agruparán el uso del dinero, como la caja, los bancos, etc.
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
@@ -1704,9 +1694,7 @@ UpdatedBy | SI | Último usuario que actualizó
 
 </html>
 
-
-
-4.2	Módulo Movimientos
+## 4.2	Módulo Movimientos
 
 Tendrá las siguientes opciones:
 •	Income: Registra el ingreso de dinero.
@@ -1715,7 +1703,7 @@ Tendrá las siguientes opciones:
 •	Report: Muestra el detalle de todos los movimientos y el saldo de cada cuenta
 
 
-4.2.1	Datos requeridos en un movimiento
+### 4.2.1	Datos requeridos en un movimiento
 
 Requiere de los campos:
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
@@ -2570,7 +2558,7 @@ UpdatedBy | SI | Último usuario que actualizó
 </html>
 
 
-4.3	Módulo Reportes
+## 4.3	Módulo Reportes
 
 Visualización única de todos los registros en un único reporte:
 •	Tipo de movimiento
